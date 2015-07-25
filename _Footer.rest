@@ -1,1 +1,1 @@
-    >>> print "This is a doctest block." 
+    This is a doctest block. 
