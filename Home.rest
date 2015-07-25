@@ -1,4 +1,3 @@
-Welcome to the planing wiki!
 >>> print "This is a doctest block." 
 This is a doctest block. 
 
