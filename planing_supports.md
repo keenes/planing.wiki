@@ -23,7 +23,7 @@ mention @pierfort123
 
 <-- et voici la template JSP Xhtml *.*-->
 
-<script>
+```
 ${:import(org.junit.Test, org.junit.Assert)}
 
 @${testType:newType(org.junit.Test)}
@@ -31,5 +31,5 @@ public void ${testName}() {
     Assert.fail("Not yet implemented");${cursor}
 }
 
-</script>
+```
 
