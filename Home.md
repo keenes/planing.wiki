@@ -1,6 +1,5 @@
 [Rdoc tutoriel](http://rdoc.sourceforge.net/)
 
- [% rdoc one-file%](% rdoc one-file)
 
 >>> print "This is a doctest block." 
 This is a doctest block. 
