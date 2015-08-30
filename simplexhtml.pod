@@ -7,5 +7,7 @@
          open my $out, '>', 'out.html' or die "Cannot open 'out.html': $!\n";
          print $out $html;
 ```
+<h5 font-color="#5e6452">
 
-<text>comme vous pouvez le voir le code n'apparais pas</text>
+comme vous pouvez le voir le code n'apparais pas
+</h5>
