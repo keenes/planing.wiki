@@ -4,7 +4,7 @@ mention @pierfort123
 
 <-- Document relatif aux Xml temp.. sur page html-->
  *  verif comment est ecris le script qui n'apparais pas sur la page wiki
-<script>
+
 ```
 <?xml version="1.0" encoding="${encoding}" ?>
 <%@ page language="java" contentType="text/html; charset=${encoding}" pageEncoding="${encoding}"%>
@@ -20,7 +20,6 @@ mention @pierfort123
 </html>
 ```
 
-</script>
 
 <-- et voici la template JSP Xhtml *.*-->
 
