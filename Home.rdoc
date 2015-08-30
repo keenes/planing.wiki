@@ -1,3 +1,8 @@
+[Rdoc tutoriel](http://rdoc.sourceforge.net/)
+
+ [% rdoc one-file%
+](% rdoc one-file)
+
 >>> print "This is a doctest block." 
 This is a doctest block. 
 keenes@747210465b4f438cf0e8c15c5f44a869ecfdb59
