@@ -1,5 +1,5 @@
 ```javascript
-         include :::PageName
+         include 'PageName'
          use Pod::Simple::XHTML;
          my $psx = Pod::Simple::XHTML->new;
          $psx->output_string(\my $html);
