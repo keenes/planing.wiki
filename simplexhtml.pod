@@ -1,6 +1,8 @@
- use Pod::Simple::XHTML;
-  my $psx = Pod::Simple::XHTML->new;
-  $psx->output_string(\my $html);
-  $psx->parse_file('path/to/Module/Name.pm');
-  open my $out, '>', 'out.html' or die "Cannot open 'out.html': $!\n";
-  print $out $html;
+```Template
+         use Pod::Simple::XHTML;
+         my $psx = Pod::Simple::XHTML->new;
+         $psx->output_string(\my $html);
+         $psx->parse_file('path/to/Module/Name.pm');
+         open my $out, '>', 'out.html' or die "Cannot open 'out.html': $!\n";
+         print $out $html;
+```
