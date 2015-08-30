@@ -3,8 +3,11 @@
 
 >>> print "This is a doctest block." 
 This is a doctest block. 
-keenes@747210465b4f438cf0e8c15c5f44a869ecfdb59
- 
+
+[[keenes@747210465b4f438cf0e8c15c5f44a869ecfdb59]]
+
+ [[de09a3a35cb2558279b59947b8600ab44654db43]]
+
         #L4
         # Header 1
 
@@ -21,9 +24,13 @@ ex0SWC9Z
 
 [GitHub]
 
->mkjm
-lùkjù
-mlkjm
+        >mkjm
+        lùkjù
+        mlkjm
+
+`#!/usr/bin/local/ruby
+fprint 'mjkh';
+`
 
 >5646
 654
