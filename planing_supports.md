@@ -5,7 +5,7 @@ mention @pierfort123
 <-- Document relatif aux Xml temp.. sur page html-->
  *  verif comment est ecris le script qui n'apparais pas sur la page wiki
 
-```
+```xml
 <?xml version="1.0" encoding="${encoding}" ?>
 <%@ page language="java" contentType="text/html; charset=${encoding}" pageEncoding="${encoding}"%>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
@@ -23,12 +23,13 @@ mention @pierfort123
 
 <-- et voici la template JSP Xhtml *.*-->
 
-```
+```javascript
 ${:import(org.junit.Test, org.junit.Assert)}
 
 @${testType:newType(org.junit.Test)}
 public void ${testName}() {
-    Assert.fail("Not yet implemented");${cursor}
+    Assert.fail("Not yet implemented");
+${cursor}
 }
 
 ```
